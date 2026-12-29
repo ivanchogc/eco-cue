@@ -1,0 +1,9 @@
+{
+  "cssVariables.lookupFiles": [
+    "src/**/*.css",
+    "node_modules/@radix-ui/colors/teal.css",
+    "node_modules/@radix-ui/colors/teal-dark.css",
+    "node_modules/@radix-ui/colors/sage.css",
+    "node_modules/@radix-ui/colors/sage-dark.css"
+  ]
+}

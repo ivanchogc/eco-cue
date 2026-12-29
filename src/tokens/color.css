@@ -1,0 +1,20 @@
+@import '@radix-ui/colors/teal.css';
+@import '@radix-ui/colors/teal-dark.css';
+@import '@radix-ui/colors/sage.css';
+@import '@radix-ui/colors/sage-dark.css';
+
+/*
+* NAMING VARIABLES PATTERN
+* --color-{category}-{element}-{status}
+*
+* --color-bg-element-hover (button::hover, etc.) 
+*/
+
+.light-theme,
+.dark-theme {
+  /** Backgrounds  */
+  --color-bg-app: var(--sage-1);
+
+  /** Typography */
+  --color-text-primary: var(--sage-12);
+}
