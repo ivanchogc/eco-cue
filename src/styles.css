@@ -3,6 +3,9 @@
 @import 'tokens/typography.css';
 @import 'tokens/spacing.css';
 @import 'tokens/shape.css';
+@import 'tokens/elevation.css';
+@import 'styles/components/button.css';
+@import 'styles/components/input.css';
 
 *,
 *::before,
@@ -14,4 +17,13 @@ body {
   font-family: var(--font-family-ui);
   background: var(--color-bg-app);
   color: var(--color-text-primary);
+}
+
+main {
+  display: block;
+  padding-bottom: env(safe-area-inset-bottom);
+}
+
+h1 {
+  font-size: var(--font-size-lg);
 }

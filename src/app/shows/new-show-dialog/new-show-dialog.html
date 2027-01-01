@@ -1,0 +1,45 @@
+<app-dialog title="Nuevo show" (closed)="closed.emit()">
+  <form id="new-show-form" [formRoot]="showForm">
+    <label class="field">
+      Nombre del show
+      <input
+        class="input"
+        placeholder="Ej. Romeo y Julieta"
+        cdkFocusInitial
+        [formField]="showForm.name"
+        [attr.aria-invalid]="showForm.name().touched() && showForm.name().invalid()"
+      />
+    </label>
+
+    @if (showForm.name().touched()) {
+      @for (error of showForm.name().errors(); track error.kind) {
+        <p class="field-error" role="alert">{{ error.message }}</p>
+      }
+    }
+
+    <fieldset class="icon-picker">
+      <legend>Ícono</legend>
+      @for (icon of icons; track icon) {
+        <label class="icon-option">
+          <input type="radio" [formField]="showForm.icon" [value]="icon" [attr.aria-label]="icon" />
+          <svg [lucideIcon]="icon"></svg>
+        </label>
+      }
+    </fieldset>
+
+    @for (error of showForm().errors(); track error.kind) {
+      <p class="field-error" role="alert">{{ error.message }}</p>
+    }
+  </form>
+
+  <button dialog-actions type="button" class="button" (click)="closed.emit()">Cancelar</button>
+  <button
+    dialog-actions
+    type="submit"
+    form="new-show-form"
+    class="button button-primary"
+    [disabled]="showForm().submitting()"
+  >
+    Crear
+  </button>
+</app-dialog>

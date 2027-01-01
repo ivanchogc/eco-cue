@@ -1,0 +1,7 @@
+.light-theme {
+  --shadow-dialog: 0 0.25rem 0.5rem rgb(0 0 0 / 0.08), 0 1rem 2.5rem rgb(0 0 0 / 0.16);
+}
+
+.dark-theme {
+  --shadow-dialog: 0 0.25rem 0.5rem rgb(0 0 0 / 0.4), 0 1rem 2.5rem rgb(0 0 0 / 0.6);
+}

@@ -1,0 +1,27 @@
+<header class="toolbar">
+  <h1>Shows ({{ filteredShows().length }})</h1>
+  <div class="actions">
+    <button type="button" class="button" aria-label="Importar show">
+      <svg lucideFolderOpen [size]="18" />
+      <span class="label">Importar</span>
+    </button>
+    <button type="button" class="button button-primary" (click)="isNewShowOpen.set(true)">
+      <svg lucidePlus [size]="18" />
+      Nuevo show
+    </button>
+  </div>
+</header>
+
+<app-search-input [(value)]="query" label="Buscar show..." />
+
+<div class="show-grid">
+  @for (show of filteredShows(); track show.id) {
+    <app-show-card [show]="show" />
+  } @empty {
+    <p class="empty">{{ query() ? 'Sin resultados.' : 'Todavía no tienes shows.' }}</p>
+  }
+</div>
+
+@if (isNewShowOpen()) {
+  <app-new-show-dialog (closed)="isNewShowOpen.set(false)" />
+}

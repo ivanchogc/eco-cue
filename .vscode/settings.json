@@ -20,5 +20,9 @@
   },
   "editor.suggestOnTriggerCharacters": true,
   "editor.quickSuggestionsDelay": 10,
-  "angular.suggest.autoImports": false
+  "angular.suggest.autoImports": false,
+  "editor.formatOnSave": true,
+  "editor.defaultFormatter": "esbenp.prettier-vscode",
+  "[html]": { "editor.defaultFormatter": "esbenp.prettier-vscode" },
+  "prettier.requireConfig": true
 }

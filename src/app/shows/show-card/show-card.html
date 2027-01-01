@@ -1,0 +1,12 @@
+<div class="show-card">
+    <span class="show-card-icon">
+        <svg [lucideIcon]="show().icon" [size]="30" />
+    </span>
+    <div class="show-card-details">
+        <span class="show-card-name">{{ show().name }}</span>
+        <span class="show-card-info">{{ show().cueCount }} cues · Editado {{ show().updatedAt | relativeDate }}</span>
+    </div>
+    <span class="show-card-arrow">
+        <svg lucideChevronRight />
+    </span>
+</div>

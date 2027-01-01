@@ -1,7 +1,9 @@
-@import '@radix-ui/colors/teal.css';
-@import '@radix-ui/colors/teal-dark.css';
-@import '@radix-ui/colors/sage.css';
-@import '@radix-ui/colors/sage-dark.css';
+@import '@radix-ui/colors/mauve.css';
+@import '@radix-ui/colors/mauve-dark.css';
+@import '@radix-ui/colors/tomato.css';
+@import '@radix-ui/colors/tomato-dark.css';
+@import '@radix-ui/colors/red.css';
+@import '@radix-ui/colors/red-dark.css';
 
 /*
 * NAMING VARIABLES PATTERN
@@ -12,9 +14,37 @@
 
 .light-theme,
 .dark-theme {
-  /** Backgrounds  */
-  --color-bg-app: var(--sage-1);
+  /** BACKGROUNDS */
+  --color-bg-app: var(--mauve-1);
+  --color-bg-subtle: var(--mauve-2);
+  --color-bg-surface: var(--mauve-3);
+  --color-bg-surface-hover: var(--mauve-4);
+  --color-bg-surface-active: var(--mauve-5);
 
-  /** Typography */
-  --color-text-primary: var(--sage-12);
+  /** UI ELEMENTS */
+  --color-bg-element: var(--tomato-3);
+  --color-bg-element-hover: var(--tomato-4);
+  --color-bg-element-active: var(--tomato-5);
+
+  /** BORDERS */
+  --color-border-subtle: var(--mauve-6);
+  --color-border-interactive: var(--mauve-7);
+  --color-border-interactive-hover: var(--mauve-8);
+
+  --color-border-brand: var(--tomato-7);
+  --color-border-brand-hover: var(--tomato-8);
+  --color-border-danger: var(--red-8);
+
+  /** BRAND SOLID */
+  --color-brand-solid: var(--tomato-9);
+  --color-brand-solid-hover: var(--tomato-10);
+  --color-brand-on-solid: white;
+
+  /** TEXTS */
+  --color-text-primary: var(--mauve-12);
+  --color-text-secondary: var(--mauve-11);
+  --color-text-danger: var(--red-11);
+
+  /** FOCUS */
+  --color-focus-ring: var(--tomato-8);
 }

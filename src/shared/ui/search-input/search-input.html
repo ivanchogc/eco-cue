@@ -1,0 +1,5 @@
+<label class="search">
+    <svg lucideSearch></svg>
+    <input #box type="search" [value]="value()" [placeholder]="label()" [attr.aria-label]="label()"
+        (input)="value.set(box.value)" />
+</label>

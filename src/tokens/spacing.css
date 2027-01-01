@@ -10,4 +10,6 @@
   /* Tamaños táctiles */
   --size-touch-min: 3rem;
   --size-button-go: 6rem;
+
+  --size-content-max: 48rem;
 }
