@@ -5,5 +5,20 @@
     "node_modules/@radix-ui/colors/teal-dark.css",
     "node_modules/@radix-ui/colors/sage.css",
     "node_modules/@radix-ui/colors/sage-dark.css"
-  ]
+  ],
+  "files.watcherExclude": {
+    "**/.angular/**": true
+  },
+  "search.exclude": {
+    "**/.angular": true
+  },
+  "angular.log": "verbose",
+  "editor.quickSuggestions": {
+    "other": "on",
+    "comments": "off",
+    "strings": "on"
+  },
+  "editor.suggestOnTriggerCharacters": true,
+  "editor.quickSuggestionsDelay": 10,
+  "angular.suggest.autoImports": false
 }
